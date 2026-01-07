@@ -1,0 +1,8 @@
+{
+  "name": "Lumina | Premium Cinema Experience",
+  "description": "A luxury, Apple-style glassy streaming platform landing page featuring deep Gemini integration for search, image generation, and video analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
